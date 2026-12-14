@@ -18,7 +18,7 @@ import java.io.File;
 import java.util.Arrays;
 
 /**
- * 课程版 Logisim 的连续时钟验收。使用 Swing 画布的手形工具和键盘监听器。
+ * Logisim 连续时钟回归测试。使用 Swing 画布的手形工具和键盘监听器。
  * 不显示窗口、不抢桌面焦点、不写寄存器，也不手动推进仿真时钟。
  * 每一步只等 CPU 回应当前按键序号，不用固定延时推断通关。
  */

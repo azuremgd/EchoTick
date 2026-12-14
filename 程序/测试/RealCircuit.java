@@ -16,7 +16,7 @@ import java.util.Arrays;
 import java.lang.reflect.Field;
 
 /**
- * 无窗口回归。直接加载项目和两个相对路径 JAR，按半周期驱动课程版 Logisim。
+ * 无窗口回归。直接加载项目和两个相对路径 JAR，按半周期驱动 Logisim 仿真。
  * 仅模拟用户输入并读取面板的 ECALL 寄存器，禁止直接改写 CPU、RAM 或面板状态。
  * 运行参数为项目路径，可再给出截图目录与 smoke 或 full 模式。
  */
