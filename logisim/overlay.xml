@@ -1,0 +1,419 @@
+<?xml version='1.0' encoding='utf-8'?>
+<overlay>
+  <lib name="8" desc="jar#EchoCircuit.jar#echo.Console" />
+  <circuit name="时序回响">
+    <a name="circuit" val="时序回响" />
+    <comp loc="(20,20)" name="EchoPanel" lib="8" />
+    <wire from="(220,670)" to="(220,690)" />
+    <comp loc="(220,690)" name="Tunnel" lib="0">
+      <a name="label" val="KEYS" />
+      <a name="width" val="32" />
+      <a name="facing" val="north" />
+      <a name="labelfont" val="Dialog plain 12" />
+    </comp>
+    <wire from="(600,670)" to="(600,690)" />
+    <comp loc="(600,690)" name="Tunnel" lib="0">
+      <a name="label" val="DISPLAY" />
+      <a name="width" val="32" />
+      <a name="facing" val="north" />
+      <a name="labelfont" val="Dialog plain 12" />
+    </comp>
+    <wire from="(980,670)" to="(980,690)" />
+    <comp loc="(980,690)" name="Tunnel" lib="0">
+      <a name="label" val="RST" />
+      <a name="width" val="1" />
+      <a name="facing" val="north" />
+      <a name="labelfont" val="Dialog plain 12" />
+    </comp>
+    <comp loc="(64,785)" name="Text" lib="6">
+      <a name="text" val="时序回响   /   ECHO CIRCUIT" />
+      <a name="font" val="Dialog bold 18" />
+      <a name="color" val="#213b5d" />
+      <a name="halign" val="left" />
+      <a name="valign" val="base" />
+    </comp>
+    <comp loc="(64,815)" name="Text" lib="6">
+      <a name="text" val="时钟滴答频率   4.1 KHz" />
+      <a name="font" val="Dialog bold 14" />
+      <a name="color" val="#213b5d" />
+      <a name="halign" val="left" />
+      <a name="valign" val="base" />
+    </comp>
+    <comp loc="(64,844)" name="Text" lib="6">
+      <a name="text" val="Ctrl + K   开启连续时钟" />
+      <a name="font" val="Dialog bold 14" />
+      <a name="color" val="#213b5d" />
+      <a name="halign" val="left" />
+      <a name="valign" val="base" />
+    </comp>
+    <comp loc="(64,873)" name="Text" lib="6">
+      <a name="text" val="手形工具点击面板后即可使用键盘" />
+      <a name="font" val="Dialog plain 14" />
+      <a name="color" val="#395568" />
+      <a name="halign" val="left" />
+      <a name="valign" val="base" />
+    </comp>
+    <comp loc="(640,790)" name="◇单周期+单级中断">
+      <a name="facing" val="east" />
+      <a name="label" val="RV32" />
+      <a name="labelloc" val="north" />
+      <a name="labelfont" val="Dialog bold 14" />
+    </comp>
+    <comp loc="(470,790)" name="Constant" lib="0">
+      <a name="value" val="0x0" />
+      <a name="width" val="1" />
+      <a name="facing" val="east" />
+    </comp>
+    <wire from="(470,790)" to="(510,790)" />
+    <comp loc="(470,810)" name="Constant" lib="0">
+      <a name="value" val="0x0" />
+      <a name="width" val="1" />
+      <a name="facing" val="east" />
+    </comp>
+    <wire from="(470,810)" to="(510,810)" />
+    <comp loc="(470,830)" name="Constant" lib="0">
+      <a name="value" val="0x0" />
+      <a name="width" val="1" />
+      <a name="facing" val="east" />
+    </comp>
+    <wire from="(470,830)" to="(510,830)" />
+    <comp loc="(380,850)" name="Clock" lib="0">
+      <a name="facing" val="east" />
+      <a name="highDuration" val="1" />
+      <a name="lowDuration" val="1" />
+      <a name="label" val="CLK" />
+      <a name="labelloc" val="north" />
+    </comp>
+    <wire from="(380,850)" to="(510,850)" />
+    <comp loc="(460,870)" name="Tunnel" lib="0">
+      <a name="label" val="RST" />
+      <a name="width" val="1" />
+      <a name="facing" val="east" />
+      <a name="labelfont" val="Dialog plain 11" />
+    </comp>
+    <wire from="(460,870)" to="(510,870)" />
+    <wire from="(640,790)" to="(690,790)" />
+    <comp loc="(690,790)" name="Tunnel" lib="0">
+      <a name="label" val="DISPLAY" />
+      <a name="width" val="32" />
+      <a name="facing" val="west" />
+      <a name="labelfont" val="Dialog plain 11" />
+    </comp>
+    <wire from="(640,870)" to="(690,870)" />
+    <comp loc="(690,870)" name="Tunnel" lib="0">
+      <a name="label" val="KEYS" />
+      <a name="width" val="32" />
+      <a name="facing" val="west" />
+      <a name="labelfont" val="Dialog plain 11" />
+    </comp>
+    <comp loc="(818,785)" name="Text" lib="6">
+      <a name="text" val="CPU   /   输入与显示接口" />
+      <a name="font" val="Dialog bold 16" />
+      <a name="color" val="#213b5d" />
+      <a name="halign" val="left" />
+      <a name="valign" val="base" />
+    </comp>
+    <comp loc="(818,815)" name="Text" lib="6">
+      <a name="text" val="LW   0x4000          按键队列" />
+      <a name="font" val="Dialog bold 14" />
+      <a name="color" val="#213b5d" />
+      <a name="halign" val="left" />
+      <a name="valign" val="base" />
+    </comp>
+    <comp loc="(818,844)" name="Text" lib="6">
+      <a name="text" val="LW   0xC000          关卡存储器" />
+      <a name="font" val="Dialog bold 14" />
+      <a name="color" val="#213b5d" />
+      <a name="halign" val="left" />
+      <a name="valign" val="base" />
+    </comp>
+    <comp loc="(818,873)" name="Text" lib="6">
+      <a name="text" val="ECALL   34          显示与按键应答" />
+      <a name="font" val="Dialog bold 14" />
+      <a name="color" val="#213b5d" />
+      <a name="halign" val="left" />
+      <a name="valign" val="base" />
+    </comp>
+  </circuit>
+  <ports>
+    <circ-port x="176" y="146" width="8" height="8" pin="720,2460" />
+    <text x="172" y="154" font-family="SansSerif" font-size="11" text-anchor="end">KEYS</text>
+  </ports>
+  <peripherals>
+    <wire from="(1440,890)" to="(1470,890)" />
+    <wire from="(1470,890)" to="(1470,880)" />
+    <wire from="(1470,880)" to="(1520,880)" />
+    <comp loc="(1550,890)" name="Multiplexer" lib="2">
+      <a name="facing" val="east" />
+      <a name="width" val="32" />
+      <a name="select" val="1" />
+      <a name="enable" val="false" />
+      <a name="selloc" val="bl" />
+    </comp>
+    <wire from="(1550,890)" to="(1650,890)" />
+    <comp loc="(1500,900)" name="Tunnel" lib="0">
+      <a name="label" val="IO_DATA" />
+      <a name="width" val="32" />
+      <a name="facing" val="east" />
+      <a name="labelfont" val="Dialog plain 11" />
+    </comp>
+    <wire from="(1500,900)" to="(1520,900)" />
+    <comp loc="(1530,930)" name="Tunnel" lib="0">
+      <a name="label" val="IO_EN" />
+      <a name="width" val="1" />
+      <a name="facing" val="north" />
+      <a name="labelfont" val="Dialog plain 11" />
+    </comp>
+    <wire from="(1530,910)" to="(1530,930)" />
+    <comp loc="(280,2460)" name="Tunnel" lib="0">
+      <a name="label" val="ALUresult" />
+      <a name="width" val="32" />
+      <a name="facing" val="east" />
+      <a name="labelfont" val="Dialog plain 11" />
+    </comp>
+    <wire from="(280,2460)" to="(310,2460)" />
+    <comp loc="(310,2460)" name="Splitter" lib="0">
+      <a name="facing" val="east" />
+      <a name="fanout" val="1" />
+      <a name="incoming" val="32" />
+      <a name="appear" val="center" />
+      <a name="bit0" val="none" />
+      <a name="bit1" val="none" />
+      <a name="bit2" val="none" />
+      <a name="bit3" val="none" />
+      <a name="bit4" val="none" />
+      <a name="bit5" val="none" />
+      <a name="bit6" val="none" />
+      <a name="bit7" val="none" />
+      <a name="bit8" val="none" />
+      <a name="bit9" val="none" />
+      <a name="bit10" val="none" />
+      <a name="bit11" val="none" />
+      <a name="bit12" val="none" />
+      <a name="bit13" val="none" />
+      <a name="bit14" val="0" />
+      <a name="bit15" val="none" />
+      <a name="bit16" val="none" />
+      <a name="bit17" val="none" />
+      <a name="bit18" val="none" />
+      <a name="bit19" val="none" />
+      <a name="bit20" val="none" />
+      <a name="bit21" val="none" />
+      <a name="bit22" val="none" />
+      <a name="bit23" val="none" />
+      <a name="bit24" val="none" />
+      <a name="bit25" val="none" />
+      <a name="bit26" val="none" />
+      <a name="bit27" val="none" />
+      <a name="bit28" val="none" />
+      <a name="bit29" val="none" />
+      <a name="bit30" val="none" />
+      <a name="bit31" val="none" />
+    </comp>
+    <wire from="(330,2460)" to="(360,2460)" />
+    <comp loc="(360,2460)" name="Tunnel" lib="0">
+      <a name="label" val="IO_EN" />
+      <a name="width" val="1" />
+      <a name="facing" val="west" />
+      <a name="labelfont" val="Dialog plain 11" />
+    </comp>
+    <comp loc="(180,2410)" name="Text" lib="6">
+      <a name="text" val="时序回响    /    数据地址译码     A14 = 0  访问 RAM           A14 = 1  读取按键或关卡存储器" />
+      <a name="font" val="Dialog bold 14" />
+      <a name="color" val="#283754" />
+      <a name="halign" val="left" />
+      <a name="valign" val="base" />
+    </comp>
+    <comp loc="(720,2460)" name="Pin" lib="0">
+      <a name="facing" val="west" />
+      <a name="width" val="32" />
+      <a name="output" val="false" />
+      <a name="tristate" val="false" />
+      <a name="label" val="KEYS" />
+      <a name="labelloc" val="north" />
+    </comp>
+    <comp loc="(650,2460)" name="Tunnel" lib="0">
+      <a name="label" val="KEYS" />
+      <a name="width" val="32" />
+      <a name="facing" val="east" />
+      <a name="labelfont" val="Dialog plain 11" />
+    </comp>
+    <wire from="(650,2460)" to="(720,2460)" />
+    <comp loc="(180,2510)" name="Text" lib="6">
+      <a name="text" val="A14    选通外设" />
+      <a name="font" val="Dialog bold 13" />
+      <a name="color" val="#213b5d" />
+      <a name="halign" val="left" />
+      <a name="valign" val="base" />
+    </comp>
+    <comp loc="(280,2550)" name="Tunnel" lib="0">
+      <a name="label" val="ALUresult" />
+      <a name="width" val="32" />
+      <a name="facing" val="east" />
+      <a name="labelfont" val="Dialog plain 11" />
+    </comp>
+    <comp loc="(310,2550)" name="Splitter" lib="0">
+      <a name="facing" val="east" />
+      <a name="fanout" val="1" />
+      <a name="incoming" val="32" />
+      <a name="appear" val="center" />
+      <a name="bit0" val="none" />
+      <a name="bit1" val="none" />
+      <a name="bit2" val="none" />
+      <a name="bit3" val="none" />
+      <a name="bit4" val="none" />
+      <a name="bit5" val="none" />
+      <a name="bit6" val="none" />
+      <a name="bit7" val="none" />
+      <a name="bit8" val="none" />
+      <a name="bit9" val="none" />
+      <a name="bit10" val="none" />
+      <a name="bit11" val="none" />
+      <a name="bit12" val="none" />
+      <a name="bit13" val="none" />
+      <a name="bit14" val="none" />
+      <a name="bit15" val="0" />
+      <a name="bit16" val="none" />
+      <a name="bit17" val="none" />
+      <a name="bit18" val="none" />
+      <a name="bit19" val="none" />
+      <a name="bit20" val="none" />
+      <a name="bit21" val="none" />
+      <a name="bit22" val="none" />
+      <a name="bit23" val="none" />
+      <a name="bit24" val="none" />
+      <a name="bit25" val="none" />
+      <a name="bit26" val="none" />
+      <a name="bit27" val="none" />
+      <a name="bit28" val="none" />
+      <a name="bit29" val="none" />
+      <a name="bit30" val="none" />
+      <a name="bit31" val="none" />
+    </comp>
+    <comp loc="(360,2550)" name="Tunnel" lib="0">
+      <a name="label" val="MAP_SEL" />
+      <a name="width" val="1" />
+      <a name="facing" val="west" />
+      <a name="labelfont" val="Dialog plain 11" />
+    </comp>
+    <wire from="(280,2550)" to="(310,2550)" />
+    <wire from="(330,2550)" to="(360,2550)" />
+    <comp loc="(180,2600)" name="Text" lib="6">
+      <a name="text" val="A15    0 为按键，1 为关卡" />
+      <a name="font" val="Dialog bold 13" />
+      <a name="color" val="#213b5d" />
+      <a name="halign" val="left" />
+      <a name="valign" val="base" />
+    </comp>
+    <comp loc="(180,2720)" name="Text" lib="6">
+      <a name="text" val="A13 … A2    关卡 ROM 的 12 位字地址" />
+      <a name="font" val="Dialog bold 13" />
+      <a name="color" val="#213b5d" />
+      <a name="halign" val="left" />
+      <a name="valign" val="base" />
+    </comp>
+    <comp loc="(280,2650)" name="Tunnel" lib="0">
+      <a name="label" val="ALUresult" />
+      <a name="width" val="32" />
+      <a name="facing" val="east" />
+      <a name="labelfont" val="Dialog plain 11" />
+    </comp>
+    <comp loc="(310,2650)" name="Splitter" lib="0">
+      <a name="facing" val="east" />
+      <a name="fanout" val="1" />
+      <a name="incoming" val="32" />
+      <a name="appear" val="center" />
+      <a name="bit0" val="none" />
+      <a name="bit1" val="none" />
+      <a name="bit2" val="0" />
+      <a name="bit3" val="0" />
+      <a name="bit4" val="0" />
+      <a name="bit5" val="0" />
+      <a name="bit6" val="0" />
+      <a name="bit7" val="0" />
+      <a name="bit8" val="0" />
+      <a name="bit9" val="0" />
+      <a name="bit10" val="0" />
+      <a name="bit11" val="0" />
+      <a name="bit12" val="0" />
+      <a name="bit13" val="0" />
+      <a name="bit14" val="none" />
+      <a name="bit15" val="none" />
+      <a name="bit16" val="none" />
+      <a name="bit17" val="none" />
+      <a name="bit18" val="none" />
+      <a name="bit19" val="none" />
+      <a name="bit20" val="none" />
+      <a name="bit21" val="none" />
+      <a name="bit22" val="none" />
+      <a name="bit23" val="none" />
+      <a name="bit24" val="none" />
+      <a name="bit25" val="none" />
+      <a name="bit26" val="none" />
+      <a name="bit27" val="none" />
+      <a name="bit28" val="none" />
+      <a name="bit29" val="none" />
+      <a name="bit30" val="none" />
+      <a name="bit31" val="none" />
+    </comp>
+    <wire from="(280,2650)" to="(310,2650)" />
+    <wire from="(330,2650)" to="(540,2650)" />
+    <comp lib="4" loc="(680,2650)" name="ROM">
+      <a name="addrWidth" val="12" />
+      <a name="dataWidth" val="32" />
+      <a name="label" val="关卡存储器" />
+      <a name="labelfont" val="Dialog plain 12" />
+      <a name="labelcolor" val="#000000" />
+      <a name="contents" />
+      <a name="Select" val="high" />
+    </comp>
+    <comp loc="(590,2690)" name="Constant" lib="0">
+      <a name="value" val="0x1" />
+      <a name="width" val="1" />
+      <a name="facing" val="east" />
+    </comp>
+    <comp loc="(890,2640)" name="Multiplexer" lib="2">
+      <a name="facing" val="east" />
+      <a name="width" val="32" />
+      <a name="select" val="1" />
+      <a name="enable" val="false" />
+      <a name="selloc" val="bl" />
+    </comp>
+    <wire from="(680,2650)" to="(860,2650)" />
+    <comp loc="(820,2630)" name="Tunnel" lib="0">
+      <a name="label" val="KEYS" />
+      <a name="width" val="32" />
+      <a name="facing" val="east" />
+      <a name="labelfont" val="Dialog plain 11" />
+    </comp>
+    <wire from="(820,2630)" to="(860,2630)" />
+    <wire from="(870,2660)" to="(870,2700)" />
+    <comp loc="(870,2700)" name="Tunnel" lib="0">
+      <a name="label" val="MAP_SEL" />
+      <a name="width" val="1" />
+      <a name="facing" val="north" />
+      <a name="labelfont" val="Dialog plain 11" />
+    </comp>
+    <wire from="(890,2640)" to="(960,2640)" />
+    <comp loc="(960,2640)" name="Tunnel" lib="0">
+      <a name="label" val="IO_DATA" />
+      <a name="width" val="32" />
+      <a name="facing" val="west" />
+      <a name="labelfont" val="Dialog plain 11" />
+    </comp>
+    <comp loc="(560,2550)" name="Text" lib="6">
+      <a name="text" val="0x4000    输入事件       0xC000    关卡数据" />
+      <a name="font" val="Dialog bold 14" />
+      <a name="color" val="#213b5d" />
+      <a name="halign" val="left" />
+      <a name="valign" val="base" />
+    </comp>
+    <comp loc="(560,2580)" name="Text" lib="6">
+      <a name="text" val="地图区每关 256 个字，前 160 个字对应 16 × 10 格" />
+      <a name="font" val="Dialog plain 13" />
+      <a name="color" val="#395568" />
+      <a name="halign" val="left" />
+      <a name="valign" val="base" />
+    </comp>
+  </peripherals>
+</overlay>

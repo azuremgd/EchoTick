@@ -1,0 +1,12 @@
+# Local-only Logisim base, generated libraries and compiled artifacts
+/*.circ
+/*.jar
+/*.zip
+/logisim/*.circ
+/logisim/*.jar
+/logisim/*.zip
+*.class
+__pycache__/
+*.py[cod]
+/build/
+/dist/
